@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno Chile - Tienda de Tecnologia</title>
+    <link rel="stylesheet" href="assets/estilos/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Tecno Chile</h1>
+            <p>Tu tienda de tecnologia</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="productos-section">
+            <h2>Productos Disponibles</h2>
+            <div id="productosGrid" class="productos-grid"></div>
+        </section>
+
+        <section class="carrito-section">
+            <h2>Carrito de Compras</h2>
+            <div id="carritoVacio" class="carrito-vacio">
+                El carrito esta vacio
+            </div>
+            <div id="carritoContenido" class="carrito-contenido" style="display: none;">
+                <table class="carrito-tabla">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="carritoItems"></tbody>
+                </table>
+
+                <div class="carrito-footer">
+                    <div class="total">
+                        <strong>Total:</strong>
+                        <span id="totalCarrito">$0</span>
+                    </div>
+                    <div class="acciones">
+                        <button onclick="limpiarCarrito()" class="btn btn-secondary">Limpiar Carrito</button>
+                        <button onclick="realizarCompra()" class="btn btn-primary">Realizar Compra</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="notificacionesCorreo" class="notificaciones" style="display: none;">
+            <h3>Notificaciones de Stock</h3>
+            <div id="listaNotificaciones"></div>
+        </section>
+    </main>
+
+    <script src="assets/scripts/script.js"></script>
+</body>
+</html>
